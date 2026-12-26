@@ -6,7 +6,7 @@ license = "GPL-3.0-only"
 description = "TIDAL for Ambra Server, using tidlers"
 
 [dependencies]
-ambra-provider-api = { path = "../../crates/ambra-provider-api" }
+ambra-provider-api = { git = "https://github.com/tetrumdev/ambra-server", rev = "d6ac819360feae99adb4572fa0718a7fbe18d90b" }
 bytes = "1"
 futures-util = "0.3.33"
 base64 = "0.22.1"

@@ -5,6 +5,7 @@ version = 4
 [[package]]
 name = "ambra-provider-api"
 version = "1.0.0"
+source = "git+https://github.com/tetrumdev/ambra-server?rev=d6ac819360feae99adb4572fa0718a7fbe18d90b#d6ac819360feae99adb4572fa0718a7fbe18d90b"
 dependencies = [
  "ambra-shared",
  "axum",
@@ -21,6 +22,7 @@ dependencies = [
 [[package]]
 name = "ambra-shared"
 version = "0.1.0"
+source = "git+https://github.com/tetrumdev/ambra-server?rev=d6ac819360feae99adb4572fa0718a7fbe18d90b#d6ac819360feae99adb4572fa0718a7fbe18d90b"
 dependencies = [
  "serde",
  "serde_json",
